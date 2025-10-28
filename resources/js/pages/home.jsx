@@ -1,5 +1,5 @@
 import { usePage } from "@stouder-io/inertia-preact";
-import { appearance } from "../Signals/Appearance";
+import { appearance } from "../signals/appearance";
 
 export default function Home() {
     const { message } = usePage().props;

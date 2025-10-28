@@ -4,7 +4,7 @@ import { createInertiaApp } from "@stouder-io/inertia-preact";
 import { render } from "preact";
 import { resolvePageComponent } from "laravel-vite-plugin/inertia-helpers";
 import { route } from "ziggy-js";
-import { appearance } from "./Signals/Appearance";
+import { appearance } from "./signals/appearance";
 
 window.route = (name, params, absolute, config = Ziggy) => {
     return route(name, params, absolute, config);
@@ -13,8 +13,8 @@ window.route = (name, params, absolute, config = Ziggy) => {
 createInertiaApp({
     resolve: (name) =>
         resolvePageComponent(
-            `./Pages/${name}.jsx`,
-            import.meta.glob("./Pages/**/*.jsx"),
+            `./pages/${name}.jsx`,
+            import.meta.glob("./pages/**/*.jsx"),
         ),
     setup({ el, App, props }) {
         render(<App {...props} />, el);
