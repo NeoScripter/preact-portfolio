@@ -15,7 +15,7 @@
         }
     </style>
 
-    @vite('resources/js/app.jsx')
+    @vite('resources/js/app.tsx')
     @routes
     @inertiaHead
 </head>
