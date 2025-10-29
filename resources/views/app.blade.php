@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="{{ str_replace('_', '-', app()->getLocale()) }}">
+<html class="overflow-x-clip" lang="{{ str_replace('_', '-', app()->getLocale()) }}">
 
 <head>
     <meta charset="utf-8" />
@@ -20,7 +20,7 @@
     @inertiaHead
 </head>
 
-<body>
+<body class="overflow-x-clip min-h-screen">
     @inertia
 </body>
 

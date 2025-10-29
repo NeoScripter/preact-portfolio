@@ -1,5 +1,6 @@
+import { appearance } from '@/app/shared/signals/appearance';
 import { usePage } from '@stouder-io/inertia-preact';
-import { appearance } from '../signals/appearance';
+import UserLayout from '../layouts/user-layout';
 
 export default function Home() {
     const { message } = usePage().props;
@@ -9,9 +10,10 @@ export default function Home() {
     };
 
     return (
-        <div class="relative max-w-full bg-red-200 text-sm">
+        <UserLayout>
+            <header>This is app header</header>
             <h1>Hello from Inertia + Preact! {message}</h1>
             <button onClick={toggle}>Toggle theme ({appearance})</button>
-        </div>
+        </UserLayout>
     );
 }
